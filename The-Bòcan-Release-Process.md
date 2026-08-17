@@ -33,7 +33,7 @@ Never git switch to release-please--branches--main by hand. Never pull on it. Ne
 - release-please tags vX.Y.Z and creates the GitHub release immediately, with your changelog section as the body.
 - release.yml builds, signs, and notarizes the DMG (about 10 minutes), uploads it to the release, re-applies the changelog section to the release body, and pushes a chore(release): update appcast commit to main, which is what Sparkle serves to updaters.
 
-## Then what (the part you asked about):
+## Then:
 
 ```
 # Wait for release.yml to go green first. 
