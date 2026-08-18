@@ -443,11 +443,7 @@ For the technically curious, the foundations under all of the above:
 
 Listed so this page never oversells:
 
-- **File management tools** (move, rename, organise from within the library) are on the roadmap.
-- **Remote control apps** (iPhone and Android controlling playback on the Mac) are designed but not built. The shipped LAN feature is Phone Sync, which is one-way file serving, not remote control.
 - **Continue Listening rail** for podcasts: fully specced, not yet implemented.
-- **AirPlay route picker:** designed; today the engine follows the system default output device. Google Cast is explicitly a non-goal.
 - **Rebuild Full-Text Search Index** and **Export Diagnostics** appear in Settings but are not functional yet.
-- **Sparkle beta channel:** the update feed is pinned to stable for now.
 - **No AppleScript, Shortcuts, or URL-scheme automation yet.** Automation today means media keys, Control Center, and Siri through the system remote-command centre.
 - **Translations:** the infrastructure is in place, but only English ships today.
