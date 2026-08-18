@@ -1,5 +1,7 @@
 Welcome to the bocan-music wiki!
 
+## Developer Documentation
 
-[The Release Process](The-Bòcan-Release-Process.md)
+[[The-Bòcan-Release-Process.md]]
+
 
