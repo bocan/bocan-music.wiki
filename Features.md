@@ -132,6 +132,22 @@ Just as important as the format list is what is deliberately or unavoidably abse
 - **WMA Lossless and WMA Pro.** These may fall back to an FFmpeg probe, but results vary; standard WMA works, the professional variants are unreliable at best.
 - **Encrypted and DRM files.** Apple FairPlay purchases and WMA DRM files will not play, period. Bòcan never attempts to strip DRM.
 - **GPL-only codecs generally.** The bundled FFmpeg is built LGPL-only, so anything requiring a GPL component is out.
+- **TrueHD.**
+- **HDCD decoding.** HDCD-encoded CD rips play as ordinary 16-bit PCM; the hidden extra bits are not decoded.
+- **xHE-AAC / USAC.** Bòcan supports AAC generically and does not enumerate profiles. AVFoundation on modern macOS can decode xHE-AAC, so it may work, but it is untested and unclaimed.
+- **Free-format and very high bitrate MP3** (up to 640 kbps). Bòcan relies on AVFoundation for MP3, which does not handle free-format streams.
+- **APL** (APE linking files).
+- **TwinVQ.**
+- **ATRAC3.**
+- **General IFF** (8SVX and friends). Bòcan only handles the DSDIFF branch of the IFF family.
+- **WSD** (Wideband Single-bit Data).
+- **Shorten** (SHN).
+- **MIDI** and all the synth infrastructure that goes with it (SoundFont/DLS, OPL3, SC-55 emulation, Audio Unit synthesizers).
+- **Tracker music** (the libopenmpt family, AHX/HVL, Syntrax).
+- **SID.**
+- **The entire game-music family:** NSF, GBS, SPC, VGM/VGZ, PSF, SSF, Dreamcast DSF, QSF, USF, 2SF/NCSF, Organya, and vgmstream-style streamed rips.
+- **Playing audio out of archives** (ZIP, RAR, GZip, 7z). Extract first.
+- **Embedded chapter atoms in MP4 and Matroska containers.** Bòcan has CUE-sheet markers and Podcasting 2.0 chapters, but does not read MP4/MKV chapter metadata.
 
 ## Library Management and Scanning
 
