@@ -1,5 +1,5 @@
 Welcome to the bocan-music wiki!
 
-[toc]
 
+[The Release Process](The-Bòcan-Release-Process.md)
 
