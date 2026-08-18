@@ -1,7 +1,7 @@
-Welcome to the bocan-music wiki!
+Not much to see here yet.
 
 ## Developer Documentation
 
-[[The-Bòcan-Release-Process.md]]
+[[The-Bòcan-Release-Process]]
 
 
