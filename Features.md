@@ -414,6 +414,7 @@ Settings uses the modern macOS System Settings layout, organised into sections:
 - **Crash reporting is consent-gated and off by default.** MetricKit diagnostic payloads are written to a local folder, never logged (they contain stack frames and paths), and shared only if you choose to attach one to an issue.
 - **In-app Log Console** (⌘⇧L): every log line since launch with live tailing, level and category filters, free-text search, pause and resume, copy, and export to a `.log` file. Diagnose a problem without leaving the app. Log capture itself can be switched off.
 - **Log redaction** keeps file paths and identifiers out of the system log.
+- **Rebuild Full-Text Search Index** and **Export Diagnostics** appear are available in Settings -> Advanced.
 
 ## Backups and Data Resilience
 
@@ -445,6 +446,5 @@ For the technically curious, the foundations under all of the above:
 
 Listed so this page never oversells:
 
-- **Rebuild Full-Text Search Index** and **Export Diagnostics** appear in Settings but are not functional yet.
 - **No AppleScript, Shortcuts, or URL-scheme automation yet.** Automation today means media keys, Control Center, and Siri through the system remote-command centre.
 - **Translations:** the infrastructure is in place, but only English ships today.
