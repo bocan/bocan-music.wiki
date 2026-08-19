@@ -270,7 +270,8 @@ Get Info (⌘I) opens a tabbed editor; selecting multiple tracks switches to bat
 ## Internet Radio
 
 - **A first-class station catalog** in the sidebar, seeded with a starter pack of twelve stations.
-- **Add stations by stream URL,** or paste a `.pls` or `.m3u` playlist URL and every stream inside is offered as a station. Importing or dropping a playlist file turns its stream entries into stations too.
+- **Broad stream support:** plain HTTP and HTTPS streams, ICY and SHOUTcast metadata streams, and HLS. All network streams are probed and decoded by the bundled FFmpeg engine, so a station can broadcast MP3, AAC (LC, HE-AAC, or HE-AACv2), Ogg Vorbis, Opus, or FLAC and it just plays.
+- **Add stations by stream URL,** or paste a `.pls`, `.m3u`, or `.m3u8` playlist URL and every stream inside is offered as a station. Importing or dropping a playlist file turns its stream entries into stations too. An `.m3u8` that turns out to be an HLS variant ladder is recognised as such and saved as a single station rather than misread as a station list.
 - **Live now-playing titles.** The ICY (and, for Ogg streams, in-stream) title takes the player's title line, the station moves to the artist line, and the macOS Now Playing widget follows.
 - **Stream details sheet:** container, codec and profile (LC versus HE-AAC), sample rate, channels, claimed bitrate, and whether the station sends titles at all. These facts, plus the station's own name, genre, and homepage from its headers, are cached per station so the sheet works offline.
 - **Honest live-stream semantics:** no fake timeline, no seeking, automatic reconnection, and station idents never pollute your scrobbles or play history.
