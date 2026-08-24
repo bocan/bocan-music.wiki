@@ -1,7 +1,7 @@
 ## Features
 
-[[Full Feature List|Features]]
-[[No AI Features]]
+- [[Full Feature List|Features]]
+- [[No AI Features]]
 
 ## User Help
 
