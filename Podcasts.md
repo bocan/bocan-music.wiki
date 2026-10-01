@@ -2,19 +2,19 @@ Bòcan is a full podcast player as well as a music player. Podcasts have their o
 
 ## Subscribing to a podcast
 
-Click **Podcasts** in the sidebar, or open **Bòcan → Settings… → Podcasts**. Paste a feed URL into the subscribe field, or search by show name. Bòcan searches Podcast Index and the Apple iTunes catalogue at the same time, removes duplicates, and shows a badge for the source of each result. A storefront country picker changes which Apple catalogue is searched.
+Click **Podcasts** in the sidebar. Type a show name into the field at the top of the Podcasts view, or paste a feed URL there. Bòcan searches Podcast Index and the Apple iTunes catalogue at the same time, removes duplicates, and shows a badge for the source of each result. A storefront country picker changes which Apple catalogue is searched.
 
 Bòcan reads RSS and Atom feeds. A feed served over plain `http` is accepted from a computer on your home network. Plain `http` feeds from the internet are not supported.
 
 ## Browsing episodes
 
-Click a show to open its episode list. Episodes are sorted newest first. Each row shows one of three states: unplayed, in progress (with the time remaining), or played. The search box filters your shows, the Continue Listening rail, and the episode list inside a show.
+Click a show to open its episode list. Episodes are listed newest first, or oldest first for a serial show. Change the order with the **Episode Order** setting of the show. Each row shows one of three states: unplayed, in progress (with the time remaining), or played. The search box filters your shows, the Continue Listening rail, and the episode list inside a show.
 
 ## Downloading episodes
 
 Click the download button on an episode row to save the episode to your Mac. The download mark fills as the file arrives, and hovering over it shows the percentage. Downloaded episodes play from disk and are available offline.
 
-Bòcan can download the newest episodes of a show automatically. Set the count under **Settings → Podcasts → Refresh**, or for one show in its per-show settings.
+Bòcan can download the newest episodes of a show automatically. Turn that on in the settings of the show, and set how many under **Settings → Podcasts**.
 
 ## Resuming playback
 

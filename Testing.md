@@ -4,9 +4,9 @@ How Bòcan is tested, and which command to run. The detail is in [DEVELOPMENT.md
 
 | Layer | Where | Command | Runs in CI |
 |---|---|---|---|
-| Module unit and integration tests | `Modules/<Name>/Tests/` | `make test-<module>` | Yes |
+| Module unit and integration tests | `Modules/<Name>/Tests/` | `make test-<module>` | Five of the twelve: `audio-engine`, `persistence`, `metadata`, `library`, `ui` |
 | App unit tests | `Tests/AppTests` (the `BocanTests` Xcode target) | `make test` | Yes |
-| Snapshot tests | The `UI` package | `make test-ui` | Yes |
+| Snapshot tests | The `UI` package | `make test-ui` | No, the snapshot suite is disabled when `CI` is set |
 | Script tests | `Scripts/tests` | `make test-scripts` | Yes, on Linux |
 | End-to-end tests | `UITests` (XCUITest) | `make test-e2e`, `make test-e2e-smoke` | No, opt-in |
 
@@ -70,7 +70,7 @@ Run a script only when you must change a fixture. Delete the affected files firs
 ## Rules that catch people
 
 - **A new database column needs fixture data.** `ColumnPopulationGuardTests` requires each column of `tracks`, `albums`, `artists`, and `cover_art` to have a value on at least one fixture row, or an entry in the allow-list with a reason.
-- **The shortcut table has a parity test.** The rows of the keyboard shortcut table in the macOS Help Book must stay identical to the in-app table in `App/HelpWindowView.swift`. `HelpShortcutParityTests` enforces it. If you change one, change the other.
+- **The in-app help has two guards.** The help text is in `Modules/UI/Sources/UI/Help/`. `HelpContentTests` fails when a help string has no String Catalog entry. The E2E `ShortcutParityTests` checks each shortcut the help mentions against the menus. If you change a shortcut, change the help too.
 - **Replace fixed sleeps with bounded waits** in UI tests.
 - **Read the Testing section of [GOTCHAS.md](https://github.com/bocan/bocan-music/blob/main/docs/GOTCHAS.md#testing)** before you debug an E2E failure. It lists the known causes of whole-suite failures.
 

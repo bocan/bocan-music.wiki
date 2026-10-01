@@ -12,7 +12,7 @@ Bòcan detects formats by **magic bytes**, never by file extension, so renamed f
 | AIFF / AIFF-C | `.aiff` `.aif` | AVFoundation, FFmpeg fallback for exotic AIFF-C compression |
 | AU / SND | `.au` `.snd` | FFmpeg |
 | Wave64 | `.w64` | FFmpeg (removes the 4 GB WAV size limit) |
-| RF64 / Broadcast Wave | `.wav` `.bwf` | FFmpeg, detected by magic bytes |
+| RF64 / Broadcast Wave | `.wav` | FFmpeg, detected by magic bytes |
 
 ### Lossless Compressed
 
@@ -40,7 +40,7 @@ Bòcan detects formats by **magic bytes**, never by file extension, so renamed f
 
 ### DSD
 
-DSD is decoded to PCM via DoP (DSD over PCM) for output to standard DACs. Native DSD output is not supported.
+DSD is decoded to PCM by FFmpeg for output to standard DACs. Native DSD output and DoP (DSD over PCM) are not supported.
 
 | Format | Extensions | Engine |
 |---|---|---|
@@ -56,7 +56,7 @@ DSD is decoded to PCM via DoP (DSD over PCM) for output to standard DACs. Native
 
 ### Output
 
-Everything is decoded internally to 32-bit float PCM. Hardware output supports up to 32-bit / 384 kHz. DSD goes out via DoP.
+Everything, DSD included, is decoded to 32-bit float PCM and played through the system output device.
 
 ## What Bòcan Does Not Play
 

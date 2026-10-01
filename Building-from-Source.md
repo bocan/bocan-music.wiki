@@ -45,7 +45,8 @@ Run `make generate` when you change `project.yml`, or when you add files to `Tes
 | `make help` | Show all targets |
 | `make build` | Debug build |
 | `make format` | Format all Swift files |
-| `make lint` | SwiftLint (strict) and SwiftFormat lint |
+| `make lint` | SwiftLint (strict) and the source audits |
+| `make format-check` | SwiftFormat lint, with no file changes |
 | `make test` | Xcode unit tests |
 | `make test-coverage` | Tests with the 80% coverage gate |
 | `make tests` | Format, lint, and the full test matrix |
@@ -70,7 +71,7 @@ Never commit `Secrets.xcconfig`.
 - **Your debug build has its own library.** The debug build is sandboxed and keeps its data in `~/Library/Containers/io.cloudcauldron.bocan/`. The installed release app uses `~/Library/Application Support/Bocan/`. The two can run at the same time, so make sure you know which one you look at.
 - **FFmpeg is pinned to a major version.** The pin is in `.ffmpeg-major`, and `make doctor` checks it. After an FFmpeg or Chromaprint upgrade in Homebrew, run `make bundle-fpcalc` again.
 - **Logs.** In Console.app, filter by the subsystem `io.cloudcauldron.bocan`. In the app, use **Help → Log Console** (`⌘⇧L`).
-- **The pre-commit hook is not strict.** `make lint` is. Run it before you push.
+- **The pre-commit hook does not catch lint errors.** It runs gitleaks and SwiftFormat, but its SwiftLint step checks nothing. `make lint` does. Run it before you push.
 
 ## Contributing
 

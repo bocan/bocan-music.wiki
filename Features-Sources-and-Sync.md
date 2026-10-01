@@ -17,7 +17,7 @@ How to use it: [[Podcasts]].
 
 ## Internet Radio
 
-- **A first-class station catalog** in the sidebar, seeded with a starter pack of twelve stations.
+- **A first-class station catalog** in the sidebar. It starts empty; a [starter list of twelve stations](https://bocan.app/radio/liminal-dial.m3u) on the website can be pasted or dropped in.
 - **Broad stream support:** plain HTTP and HTTPS streams, ICY and SHOUTcast metadata streams, and HLS. All network streams are probed and decoded by the bundled FFmpeg engine, so a station can broadcast MP3, AAC (LC, HE-AAC, or HE-AACv2), Ogg Vorbis, Opus, or FLAC and it just plays.
 - **Add stations by stream URL,** or paste a `.pls`, `.m3u`, or `.m3u8` playlist URL and every stream inside is offered as a station. Importing or dropping a playlist file turns its stream entries into stations too. An `.m3u8` that turns out to be an HLS variant ladder is recognised as such and saved as a single station rather than misread as a station list.
 - **Live now-playing titles.** The ICY (and, for Ogg streams, in-stream) title takes the player's title line, the station moves to the artist line, and the macOS Now Playing widget follows.
@@ -31,7 +31,7 @@ How to use it: [[Internet Radio|Internet-Radio]].
 
 Subsonic, Navidrome, Airsonic, and OpenSubsonic servers are first-class sources alongside the local library:
 
-- **Up to nine servers,** each with its own sidebar section and ⌘⇧1 through ⌘⇧9 to jump straight to it.
+- **More than one server,** each with its own sidebar section. ⌘⇧1 through ⌘⇧9 expand or collapse the first nine sections, in sidebar order.
 - **Per-server browsing:** Songs, Albums, Artists, Genres, Playlists, Starred, Random, Recently Added, and Most Played, plus Internet Radio, Podcasts, and Bookmarks where the server supports them.
 - **Capability detection.** Bòcan probes each server for its type, version, and advertised OpenSubsonic extensions, and only shows what the server can actually do.
 - **Secure auth:** token-plus-salt or API key, stored in the macOS Keychain.

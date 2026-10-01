@@ -29,9 +29,11 @@ Open an issue at [github.com/bocan/bocan-music/issues](https://github.com/bocan/
 | Data | Location |
 |---|---|
 | Library database, cover art, backups | `~/Library/Application Support/Bocan/` |
-| Logs and diagnostic reports | `~/Library/Logs/Bocan/` |
+| Crash diagnostic reports, only after you give consent | `~/Library/Logs/Bocan/diagnostics/` |
 | Preferences | `~/Library/Preferences/io.cloudcauldron.bocan.plist` |
 | Passwords and service credentials | The macOS Keychain |
+
+Ordinary logs stay in memory. A log file exists only after you export one from the Log Console or with **Settings → Advanced → Export Diagnostics…**.
 
 Delete those folders to remove everything Bòcan knows about you. Your music files are not in these folders and are not changed.
 
@@ -67,7 +69,7 @@ Use **Settings → Advanced → Rebuild Full-Text Search Index**.
 
 ### Loud and quiet songs in one album play at the same level
 
-Album gain was added in 2.19.0. Run **Compute missing ReplayGain values** to fill in the album gain from the values you have. No song is measured again.
+Album gain was added in 2.19.0. Run **Tools → Compute Missing ReplayGain** to fill in the album gain from the values you have. No song is measured again.
 
 ### A surround file has the wrong volume
 
@@ -99,8 +101,8 @@ The dot next to each server shows its state:
 | Dot | Meaning | What to do |
 |---|---|---|
 | Orange | Authentication failed | Enter the username and password again under **Settings → Sources** |
-| Grey | Unreachable | Check the URL, the network, and that the server is running |
-| Red | Server error | Look at the server's own log |
+| Red | Unreachable or server error | Check the URL, the network, and that the server is running. Then look at the server's own log |
+| Grey | Not checked yet | Wait, or use **Test Connection** |
 
 - Use **Test Connection** in the server editor under **Settings → Sources**.
 - For a server with a self-signed certificate, turn on the self-signed TLS option for that server.
@@ -117,7 +119,7 @@ More detail is in [[Subsonic Servers|Subsonic-Servers]].
 
 ### Downloaded episodes use too much disk space
 
-Open **Tools → Library Summary** (`⌘⇧Y`), select the Podcasts tab, and use **Reap Now**. You can also set a retention policy for each show.
+Open **Tools → Library Summary** (`⌘⇧Y`), select the Podcasts tab, and use **Reap Now**. A retention policy does not free disk space. It only shortens the episode list, and downloaded, played, and in-progress episodes are always kept.
 
 ## Scrobbling
 

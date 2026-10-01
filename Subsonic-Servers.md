@@ -2,19 +2,19 @@ Bòcan treats Subsonic-compatible servers (including Navidrome and Airsonic) as 
 
 ## Adding a server
 
-Open **Bòcan → Settings… → Sources**, then click **Add Server**. Enter the server URL (including `https://`), a username, and a password. Credentials are stored in the macOS Keychain; the password is never written to disk. You can connect up to nine Subsonic, Navidrome, or Airsonic servers.
+Open **Bòcan → Settings… → Sources**, then click **Add Server**. Enter the server URL (including `https://`), a username, and a password. Credentials are stored in the macOS Keychain; the password is never written to the library or to preferences. You can add more than one Subsonic, Navidrome, or Airsonic server.
 
 ## Connection status dots
 
-Each server in the sidebar shows a coloured dot:
+Each server in the sidebar shows its state:
 
-| Dot | Meaning |
+| Indicator | Meaning |
 |---|---|
+| Spinner | Connecting |
 | Green | Online |
-| Blue, pulsing | Connecting |
 | Orange | Authentication failed |
-| Grey | Unreachable |
-| Red | Server error |
+| Red | Unreachable or server error |
+| Grey | Not checked yet |
 
 Every dot has a VoiceOver label announcing the server name and current state.
 
@@ -24,11 +24,11 @@ When a server you are browsing goes offline, an orange banner appears at the top
 
 ## Browsing
 
-Each server contributes its own sidebar section listing only the buckets it advertises: Albums, Artists, Genres, Years, Random, Recently Added, Recently Played, Most Played, Starred, Playlists, Podcasts, Radio. New buckets appear automatically when the server's capabilities change.
+Each server has its own sidebar section: Songs, Albums, Artists, Genres, Playlists, Starred, Random, Recently Added and Most Played, plus Internet Radio, Podcasts and Bookmarks when the server supports them. Bòcan checks what a server supports at launch, at most once a day, and when you click **Test Connection** in **Settings → Sources**.
 
 ## Federated search
 
-Press `⌘F` and start typing. Bòcan queries every connected server in parallel alongside your local library and groups the results by source.
+Press `⌘F` in a server's Songs, Albums or Artists view and start typing. Bòcan searches every server that has **Include in global search** switched on, in parallel, and a Source column shows which server each result is from.
 
 ## Stars and ratings
 
@@ -36,8 +36,8 @@ Starring a track or setting a 1 to 5 star rating writes back to the server via t
 
 ## Streaming and scrobbling
 
-Tracks stream through the same gapless audio engine as local files, with HTTP range requests for accurate seeking. Scrobbles are sent both to the server's own scrobble endpoint and to your configured Last.fm, ListenBrainz, or Rocksky accounts.
+Tracks play through the same gapless audio engine as local files. Bòcan downloads each track completely before it starts, so seeking is exact. Scrobbles are sent both to the server's own scrobble endpoint and to your configured Last.fm, ListenBrainz, or Rocksky accounts.
 
-## Jump shortcuts
+## Server shortcuts
 
-`⌘⇧1` through `⌘⇧9` jump straight to the first nine source servers in the order they appear in **Settings → Sources**.
+`⌘⇧1` through `⌘⇧9` expand or collapse the first nine servers in the sidebar, in the order they appear there.

@@ -86,7 +86,7 @@ These work in the app but are not in the in-app help table.
 | Action | Shortcut |
 |---|---|
 | Edit Lyrics | `⌘⌥⇧L` |
-| Jump to Source Server 1 to 9 | `⌘⇧1` through `⌘⇧9` |
+| Expand or Collapse Server 1 to 9 in the Sidebar | `⌘⇧1` through `⌘⇧9` |
 | Tag editor: Undo | `⌘Z` |
 | Tag editor: Save | `⌘↩` |
 | Tag editor: Cancel | `Esc` |

@@ -14,18 +14,18 @@
 **User Guide**
 
 - [[Installation]]
-- [[Podcasts]]
-- [[Internet Radio|Internet-Radio]]
 - [[Phone Sync|Phone-Sync]]
 - [[Troubleshooting]]
 
 **In-App Help**
 
 - [[Getting Started|Getting-Started]]
+- [[Podcasts]]
+- [[Internet Radio|Internet-Radio]]
+- [[Subsonic Servers|Subsonic-Servers]]
 - [[Keyboard Shortcuts|Keyboard-Shortcuts]]
 - [[Mouse Buttons|Mouse-Buttons]]
 - [[Supported Formats|Supported-Formats]]
-- [[Subsonic Servers|Subsonic-Servers]]
 
 **Developer Documentation**
 

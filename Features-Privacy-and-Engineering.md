@@ -27,8 +27,8 @@ For the technically curious, the foundations under all of the above:
 - **An 80% line-coverage gate in CI**; the build fails if coverage drops.
 - **GRDB 7** with typed repositories, FTS5 full-text search, reactive observation, and 53 numbered schema migrations.
 - **A serious end-to-end XCUITest suite:** menu crawls, shortcut-parity tests, settings and window crawls, visualizer liveness checks, accessibility audits, and hermetic loopback servers standing in for radio stations and podcast feeds.
-- **XcodeGen** project generation, CodeQL, SwiftLint, SwiftFormat, and Dependabot on every pull request, and a weekly automated dependency-freshness check.
-- **Localization-ready** with a full String Catalog (about 1,900 keys), though English is currently the only shipping language.
+- **XcodeGen** project generation, SwiftLint, SwiftFormat, gitleaks, Snyk, and Dependabot on every pull request, and a weekly automated dependency-freshness check.
+- **Localization-ready** with a full String Catalog (about 2,200 keys), though English is currently the only shipping language.
 
 ## Planned and Not Yet Shipped
 

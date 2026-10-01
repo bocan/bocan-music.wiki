@@ -5,7 +5,7 @@ How Bòcan scans, analyses, tags, and protects your library. This page is part o
 - **Folder-based and non-destructive.** Point Bòcan at your music directories and it indexes without touching a single file. Multiple library roots are supported, managed in Settings with per-root removal.
 - **Live folder watching.** An FSEvents watcher picks up new and changed files automatically (toggleable).
 - **Quick and full rescans** (⌘⌥R / ⌘⌥⇧R), cancellable, with a live banner showing the current path. A quit guard intercepts ⌘Q while a scan or ReplayGain analysis is running.
-- **Deduplication** via mtime plus content fingerprints keeps re-scans clean; every track gets a content hash, backfilled in the background.
+- **Change detection** by modification time and file size keeps re-scans clean and quick. Every track also gets a content hash for Phone Sync, backfilled in the background.
 - **Sidecar cover art.** `cover.jpg`, `folder.png`, and friends are picked up at scan time when tags carry no embedded art.
 - **Compilation grouping.** Files flagged as compilations group under a single "Various Artists" album even when the Album Artist tag is empty, and split albums self-heal on the next scan.
 - **Duplicate finder** (Tools, Find Duplicates) groups tracks sharing title, artist, and duration, shows the bitrate of each copy, and removes copies from the library only, never from disk.

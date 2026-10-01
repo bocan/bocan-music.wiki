@@ -15,7 +15,7 @@ Pairing takes about ten seconds and is necessary only once for each phone.
 
 1. On the Mac, open **Settings → Phone Sync** and click **Pair a Phone**. A six-digit code appears.
 2. On the phone, select your Mac from the list and type the code.
-3. The Mac asks **"Pair with this phone?"** Click **Pair**.
+3. The Mac asks **"Pair with this phone?"** Click **Trust**.
 
 Paired phones are listed in the same settings pane. Each one has a **Revoke** button. A revoked phone is blocked at the connection layer the next time it tries to connect.
 
@@ -45,7 +45,7 @@ Your original files are never changed. Select **Original** quality to stop the c
 ## How pairing keeps you safe
 
 - **The six-digit code is a verification code, not a secret.** It is derived from the cryptographic identities of the two devices on that exact connection. It proves that the phone in your hand is the phone the Mac talks to. The code has no value on a different connection, and it expires with the pairing window.
-- **The final confirmation on the Mac is deliberate.** The code is the phone proving itself. The click on **Pair** is you, at the keyboard, giving trust. No device can pair itself.
+- **The final confirmation on the Mac is deliberate.** The code is the phone proving itself. The click on **Trust** is you, at the keyboard, giving trust. No device can pair itself.
 - **Pairing attempts are rate-limited.**
 - **Each connection after pairing uses mutual TLS with pinned certificates in the two directions.** The Mac answers only phones it has paired, and the phone trusts only the Mac it paired with.
 

@@ -26,20 +26,20 @@ Sparkle keeps the app current after that. New here? Start with [[Getting Started
 ## User Guide
 
 - [[Installation]]: install, verify the download, update, and uninstall.
-- [[Podcasts]]: subscribe, download, chapters, transcripts, and per-show settings.
-- [[Internet Radio|Internet-Radio]]: add stations and station lists, and see stream details.
 - [[Phone Sync|Phone-Sync]]: pair an Android phone and sync your library over Wi-Fi.
 - [[Troubleshooting]]: logs, data locations, and answers to frequent problems.
 
 ## In-App Help
 
-Mirrors the in-app help (**Help → Bòcan Music Help**), page for page.
+The same seven pages as the in-app help (**Help → Bòcan Music Help**), in the same order. The Podcasts and Internet Radio pages here have more detail than the app.
 
 - [[Getting Started|Getting-Started]]: your first ten minutes.
+- [[Podcasts]]: subscribe, download, chapters, transcripts, and per-show settings.
+- [[Internet Radio|Internet-Radio]]: add stations and station lists, and see stream details.
+- [[Subsonic Servers|Subsonic-Servers]]: Subsonic, Navidrome, and Airsonic as sources.
 - [[Keyboard Shortcuts|Keyboard-Shortcuts]]: the full shortcut reference.
 - [[Mouse Buttons|Mouse-Buttons]]: back and forward buttons, and the Logitech workaround.
 - [[Supported Formats|Supported-Formats]]: what plays and which tags are read.
-- [[Subsonic Servers|Subsonic-Servers]]: Subsonic, Navidrome, and Airsonic as sources.
 
 ## Developer Documentation
 

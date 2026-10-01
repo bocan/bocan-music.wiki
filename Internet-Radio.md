@@ -1,4 +1,4 @@
-Bòcan plays internet radio stations from the **Radio** section of the sidebar. A starter pack of twelve stations is there on first launch.
+Bòcan plays internet radio stations from the **Radio** section of the sidebar. The station list starts empty. For a starter list of twelve stations, paste `https://bocan.app/radio/liminal-dial.m3u` as a station list (see below).
 
 ## Adding a station
 

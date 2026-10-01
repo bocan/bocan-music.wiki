@@ -3,7 +3,7 @@ Lyrics, visualizers, the player surfaces, appearance, accessibility, and setting
 ## Lyrics
 
 - **A proper LRC parser:** standard and extended timestamps, multi-timestamp lines, metadata tags, millisecond offsets, and word-level enhanced markers (parsed and stored for future use). Malformed lines degrade to unsynced text.
-- **Five sources, resolved in priority order:** your own edits, embedded synced lyrics (SYLT/MP4), sidecar `.lrc` files, embedded unsynced lyrics, and an opt-in LRClib fetch. A badge shows where the current lyrics came from, and the priority order is configurable.
+- **Five sources, resolved in priority order:** your own edits, embedded synced lyrics (LRC timestamps inside the lyrics tag), sidecar `.lrc` files, embedded unsynced lyrics, and an opt-in LRClib fetch. A badge shows where the current lyrics came from, and the priority order is configurable.
 - **Karaoke-style lyrics pane** (⌘⌥L) beside the queue, with the current line highlighted in time with playback and a per-track offset adjustment in milliseconds.
 - **Lyrics editor** (⌘⌥⇧L) with an Auto / Synced / Plain mode picker; auto mode detects LRC timestamps. Works on any track, not just the one playing, and batch mode can apply lyrics to all selected tracks.
 - **Write-back is optional:** lyrics can be saved into the files themselves (USLT / Vorbis LYRICS) or kept in Bòcan's database only.
@@ -45,7 +45,7 @@ Bòcan aims to be fully usable without a mouse or a screen:
 - **Full keyboard navigation** with logical focus sections and no focus traps.
 - **Dynamic Type throughout:** every label, badge, and table cell scales with the macOS text size setting.
 - **Grouped elements:** album cells, artist rows, and genre chips read as single logical elements.
-- **Stateful controls:** transport buttons carry their state ("Shuffle, on, button") and EQ sliders report gain meaningfully ("80 Hz, +3.0 dB").
+- **Stateful controls:** transport buttons carry their state ("Shuffle, on, button") and EQ sliders report gain meaningfully ("63 Hz EQ band, +3.0 dB").
 - **A built-in colour-contrast audit** in Settings checks the app's own palette against WCAG 2.1 AA.
 - Accessibility identifiers cover every surface, verified by automated tests. The README is candid that this is ongoing work.
 
@@ -54,7 +54,7 @@ Bòcan aims to be fully usable without a mouse or a screen:
 - **Dedicated windows** for the main browser, Mini Player, Settings, Equaliser and DSP, Library Summary, Full-screen Visualizer, Track Info, Log Console, Help, About, and Notices and Licences (third-party licences rendered in-app, no browser).
 - **Single-instance enforcement:** launching a second copy just activates the running one.
 - **Launch at login** option, window-mode restoration, and a quit guard during scans and analysis.
-- **In-app Help** (⌘?) covering Getting Started, Keyboard Shortcuts, Mouse Buttons, Formats, and Subsonic. An automated parity test keeps its shortcut table identical to the one in the bundled macOS Help Book.
+- **In-app Help** (⌘?) with seven pages: Getting Started, Podcasts, Internet Radio, Subsonic Servers, Keyboard Shortcuts, Mouse Buttons, and Supported Formats. Automated tests check that each help string is in the String Catalog and that each shortcut the help mentions agrees with the menus.
 - Native window tabbing is deliberately disabled: every main window shares one view model, so tabs would have been a lie.
 
 ## Keyboard Shortcuts
@@ -67,7 +67,7 @@ Settings uses the modern macOS System Settings layout, organised into sections:
 
 - **General:** launch at login, window-mode restoration, menu bar extra, the three Dock options, and track-change notifications.
 - **Appearance:** theme, accent colour, row density.
-- **Library:** folder watching, quick-scan default, cover-art embedding, and library roots management.
+- **Library:** folder watching, cover-art embedding, Deep Dive, and library roots management.
 - **Sources:** the Subsonic server list and per-server editors, with Test Connection and Test All.
 - **Smart Playlists:** live-update default, observation debounce window, and random-order re-rolling.
 - **Podcasts:** refresh, auto-download, skip intervals, default speed, storefront, and Podcast Index API status.
