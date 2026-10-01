@@ -12,7 +12,7 @@ Bòcan detects formats by **magic bytes**, never by file extension, so renamed f
 | AIFF / AIFF-C | `.aiff` `.aif` | AVFoundation, FFmpeg fallback for exotic AIFF-C compression |
 | AU / SND | `.au` `.snd` | FFmpeg |
 | Wave64 | `.w64` | FFmpeg (removes the 4 GB WAV size limit) |
-| RF64 / Broadcast Wave | `.wav` | FFmpeg, detected by magic bytes |
+| RF64 | `.wav` | FFmpeg, detected by magic bytes |
 
 ### Lossless Compressed
 
