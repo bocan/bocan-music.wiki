@@ -42,6 +42,7 @@ The full keyboard shortcut reference, grouped the same way as the in-app help (*
 | Show Lyrics | `⌘⌥L` |
 | Show Visualizer | `⌘⇧V` |
 | Open Fullscreen Visualizer | `⌘⇧F` |
+| Enter Immersive Mode | `⌘⇧I` |
 | Toggle Miniplayer | `⌘⌥M` |
 
 ## Library and Playlists
@@ -77,5 +78,18 @@ The full keyboard shortcut reference, grouped the same way as the in-app help (*
 | Show Recent Scrobbles | `⌘⌥⇧S` |
 | Log Console | `⌘⇧L` |
 | Bòcan Music Help | `⌘?` |
+
+## Other shortcuts
+
+These work in the app but are not in the in-app help table.
+
+| Action | Shortcut |
+|---|---|
+| Edit Lyrics | `⌘⌥⇧L` |
+| Jump to Source Server 1 to 9 | `⌘⇧1` through `⌘⇧9` |
+| Tag editor: Undo | `⌘Z` |
+| Tag editor: Save | `⌘↩` |
+| Tag editor: Cancel | `Esc` |
+| Playlist: Remove Selection from Playlist | `⌫` |
 
 Tip: you can also start a search from any browse view just by typing. The first letter jumps into the search box and the query builds from there.

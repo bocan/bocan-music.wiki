@@ -10,3 +10,7 @@ Bòcan plays all formats supported by macOS Core Audio plus additional formats v
 ## Tag formats
 
 ID3v2 (MP3), Vorbis Comments (FLAC/OGG/Opus), MP4/iTunes tags (M4A/AAC), APEv2.
+
+## More detail
+
+This page is the short list. For file extensions, the engine for each format, and the formats Bòcan does not play, see [[Formats in the feature list|Features-Formats]].

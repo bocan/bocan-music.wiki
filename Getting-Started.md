@@ -30,4 +30,4 @@ Switch to the compact window with `⌘⌥M` or **Window → Toggle Miniplayer**.
 
 ## Scrobbling
 
-Connect your Last.fm, Musicbrainz, or Rocksky account under **Bòcan → Settings… → Scrobbling** to enable automatic track scrobbling.
+Connect your Last.fm, ListenBrainz, or Rocksky account under **Bòcan → Settings… → Scrobbling** to enable automatic track scrobbling.

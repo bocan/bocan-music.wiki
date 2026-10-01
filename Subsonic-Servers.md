@@ -36,7 +36,7 @@ Starring a track or setting a 1 to 5 star rating writes back to the server via t
 
 ## Streaming and scrobbling
 
-Tracks stream through the same gapless audio engine as local files, with HTTP range requests for accurate seeking. Scrobbles are sent both to the server's own scrobble endpoint and to your configured Last.fm, Musicbrainz, or Rocksky accounts.
+Tracks stream through the same gapless audio engine as local files, with HTTP range requests for accurate seeking. Scrobbles are sent both to the server's own scrobble endpoint and to your configured Last.fm, ListenBrainz, or Rocksky accounts.
 
 ## Jump shortcuts
 
