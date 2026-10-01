@@ -35,5 +35,5 @@ How you find music, queue it, and organise it into playlists. This page is part 
 - **Multi-key sorting** with priorities (say artist, then track number, then title), each ascending or descending, plus on-the-fly column-header re-sorting.
 - **Live versus snapshot mode** per smart playlist, with a configurable debounce and a manual refresh for snapshots.
 - **Starter smart playlists** seeded on first run: Recently Added, Top 25 Most Played, Unrated, Loved, Never Played, Five Stars, High Bitrate.
-- **Import** M3U, M3U8, PLS, XSPF, CUE, and iTunes `Library.xml` (⌘⌥⇧O), with fuzzy track matching and a preview of matched, missing, and station counts. Stream URLs inside imported playlists become radio stations instead of missing tracks.
+- **Import** M3U, M3U8, PLS, XSPF, and CUE (⌘⌥⇧O), with fuzzy track matching and a preview of matched, missing, and station counts. Stream URLs inside imported playlists become radio stations instead of missing tracks.
 - **Export** M3U, M3U8, PLS, and XSPF with absolute or relative paths.
