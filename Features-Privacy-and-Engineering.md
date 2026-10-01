@@ -14,7 +14,7 @@ How to use them: [[Troubleshooting]].
 
 - **Signed and notarized DMG** from [bocan.app/download](https://bocan.app/download) or GitHub Releases, and a **Homebrew tap** (`brew tap bocan/bocan && brew install bocan`).
 - **Sparkle in-app updates** with EdDSA-signed appcasts: checks automatically, never installs silently.
-- **Sandboxed and hardened:** app sandbox with user-selected file access and security-scoped bookmarks.
+- **Signed with a Developer ID and notarised by Apple.** The release app is not sandboxed.
 
 How to install and update: [[Installation]].
 

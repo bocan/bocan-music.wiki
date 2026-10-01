@@ -54,7 +54,7 @@ Bòcan aims to be fully usable without a mouse or a screen:
 - **Dedicated windows** for the main browser, Mini Player, Settings, Equaliser and DSP, Library Summary, Full-screen Visualizer, Track Info, Log Console, Help, About, and Notices and Licences (third-party licences rendered in-app, no browser).
 - **Single-instance enforcement:** launching a second copy just activates the running one.
 - **Launch at login** option, window-mode restoration, and a quit guard during scans and analysis.
-- **In-app Help** (⌘?) covering Getting Started, Keyboard Shortcuts, Mouse Buttons, Formats, and Subsonic, kept byte-identical to the macOS Help Book by automated parity tests.
+- **In-app Help** (⌘?) covering Getting Started, Keyboard Shortcuts, Mouse Buttons, Formats, and Subsonic. An automated parity test keeps its shortcut table identical to the one in the bundled macOS Help Book.
 - Native window tabbing is deliberately disabled: every main window shares one view model, so tabs would have been a lie.
 
 ## Keyboard Shortcuts

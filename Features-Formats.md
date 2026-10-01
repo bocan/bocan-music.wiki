@@ -68,7 +68,8 @@ Just as important as the format list is what is deliberately or unavoidably abse
 - **WMA Lossless and WMA Pro.** These may fall back to an FFmpeg probe, but results vary; standard WMA works, the professional variants are unreliable at best.
 - **Encrypted and DRM files.** Apple FairPlay purchases and WMA DRM files will not play, period. Bòcan never attempts to strip DRM.
 - **GPL-only codecs generally.** The bundled FFmpeg is built LGPL-only, so anything requiring a GPL component is out.
-- **Dolby Atmos object rendering.** Surround mixes, TrueHD included, play folded to stereo; the Atmos objects are not rendered.
+- **Raw TrueHD files** (`.thd`, `.mlp`). The library scanner does not pick them up. TrueHD inside Matroska (`.mka`, `.mkv`) scans and plays.
+- **Dolby Atmos object rendering.** Surround mixes play folded to stereo; the Atmos objects are not rendered.
 - **HDCD decoding.** HDCD-encoded CD rips play as ordinary 16-bit PCM; the hidden extra bits are not decoded.
 - **xHE-AAC / USAC.** Bòcan supports AAC generically and does not enumerate profiles. AVFoundation on modern macOS can decode xHE-AAC, so it may work, but it is untested and unclaimed.
 - **Free-format and very high bitrate MP3** (up to 640 kbps). Bòcan relies on AVFoundation for MP3, which does not handle free-format streams.
