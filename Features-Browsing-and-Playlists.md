@@ -2,7 +2,7 @@ How you find music, queue it, and organise it into playlists. This page is part 
 
 ## Browsing, Search and Navigation
 
-- **Sidebar sections:** Songs, Albums, Artists, Genres, Composers, Podcasts, and Radio under the local library; Subsonic servers under Sources; Recently Added, Recently Played, Most Played, and History under Recents; Up Next; and Playlists with folders.
+- **Sidebar sections:** Songs, Albums, Artists, Genres, Composers, Podcasts, and Radio under the local library; Subsonic and Jellyfin servers under Sources; Recently Added, Recently Played, Most Played, and History under Recents; Up Next; and Playlists with folders.
 - **List or album-grid views** for Artists, Genres, and Composers, toggled in-view or from the View menu. Grid cards show a 2x2 mosaic of that collection's album covers. The choice is remembered per section.
 - **Flexible sorting** for Albums, Artists, Genres, Composers, and Podcasts (by name, count, year, unplayed episodes, and more), remembered across launches.
 - **Album-artists filter.** The Artists view can hide one-song guest credits and "feat." appearances; the funnel icon fills while the filter is active and the choice sticks.
@@ -18,14 +18,14 @@ How you find music, queue it, and organise it into playlists. This page is part 
 
 ## Queue, Shuffle and History
 
-- **Up Next** (⌘⌥U) is a drag-reorderable list and a drop target; missing files are marked and explained. Drag a streamed Subsonic song straight in alongside local tracks.
+- **Up Next** (⌘⌥U) is a drag-reorderable list and a drop target; missing files are marked and explained. Drag a streamed Subsonic or Jellyfin song straight in alongside local tracks.
 - **Full queue operations:** play from here, play next, move to bottom, insert, remove (playback advances safely if you remove the current item), reorder around the playing track, clear (⌘⇧⌫).
 - **Live playlist sync.** Add or remove tracks from a manual playlist while it plays and Up Next updates immediately. Sequential mode keeps your position and reorders around it; shuffle drops removed tracks and slots new ones in.
 - **Repeat modes** off, all, and one, cycled with ⌘⇧E. Repeat-one only governs automatic end-of-track advance; pressing Next deliberately moves on, matching Apple Music and Spotify behaviour.
 - **Seeded shuffle.** Turning shuffle off restores the original order from the current item. Two strategies ship: classic Fisher-Yates and Smart Shuffle, which weights by rating, loved status, and play count, penalises tracks played in the last 24 hours, and spaces out same-album tracks.
 - **Per-track shuffle exclusion** from the context menu or a table column.
 - **Queue persistence** across launches, and a **crash-recovery banner** after an unclean exit offering Recover or Start Fresh.
-- **Play and skip recording** feeds play counts, skip counts, last-played dates, and the scrobblers, including for streamed Subsonic songs.
+- **Play and skip recording** feeds play counts, skip counts, last-played dates, and the scrobblers, including for streamed Subsonic and Jellyfin songs.
 
 ## Playlists
 

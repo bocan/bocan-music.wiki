@@ -23,6 +23,7 @@
 - [[Podcasts]]
 - [[Internet Radio|Internet-Radio]]
 - [[Subsonic Servers|Subsonic-Servers]]
+- [[Jellyfin Servers|Jellyfin-Servers]]
 - [[Keyboard Shortcuts|Keyboard-Shortcuts]]
 - [[Mouse Buttons|Mouse-Buttons]]
 - [[Supported Formats|Supported-Formats]]

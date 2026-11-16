@@ -24,8 +24,9 @@ The Xcode project is generated from `project.yml` with XcodeGen. Do not edit the
 | `Acoustics` | Chromaprint fingerprinting, AcoustID and MusicBrainz lookup |
 | `Library` | The folder scanner, the FSEvents watcher, the conflict resolver, the cover-art cache |
 | `Playback` | The `QueuePlayer` actor, queue, history, shuffle strategies, gapless and crossfade scheduling, system Now Playing, the sleep timer |
-| `Scrobble` | The Last.fm, ListenBrainz, and Rocksky providers, and the offline scrobble queue |
+| `Scrobble` | The Last.fm, ListenBrainz, and Rocksky providers, the Subsonic and Jellyfin play-report providers, and the offline scrobble queue |
 | `Subsonic` | The Subsonic, Navidrome, and Airsonic client, capability detection, Keychain credentials |
+| `Jellyfin` | The Jellyfin client over the official Swift SDK, password and Quick Connect sign-in, the access token in the Keychain, the connection monitor, favourites. A sibling of `Subsonic` that never imports it |
 | `Podcasts` | Feed refresh, search through Podcast Index and iTunes, subscriptions, episode downloads, Podcasting 2.0 extras |
 | `SyncServer` | Phone Sync: pairing, the trust store, the mutual-TLS HTTP server, manifest and file serving |
 | `UI` | SwiftUI views, view models, the mini player, settings, theming, snapshot tests |
@@ -48,6 +49,7 @@ flowchart BT
     Playback --> AudioEngine
     Scrobble --> Playback
     Subsonic --> Persistence
+    Jellyfin --> Persistence
     Podcasts --> Persistence
     SyncServer --> Library
     SyncServer --> Podcasts
@@ -56,6 +58,7 @@ flowchart BT
     UI --> Playback
     UI --> Scrobble
     UI --> Subsonic
+    UI --> Jellyfin
     App --> UI
     App --> Podcasts
     App --> SyncServer
@@ -73,6 +76,7 @@ The diagram shows the main edges only. The exact list is in the `Package.swift` 
 | Chromaprint (`fpcalc`) | Audio fingerprints for AcoustID |
 | FeedKit | RSS and Atom feed parsing |
 | SwiftSonic | The Subsonic API client |
+| Jellyfin SDK for Swift (with Get and SwiftNIO) | The Jellyfin API client, used only inside the `Jellyfin` module |
 | Sparkle 2 | In-app updates |
 
 The full list with licences is in [NOTICES.md](https://github.com/bocan/bocan-music/blob/main/NOTICES.md).
@@ -103,6 +107,7 @@ Some ADRs to start with:
 | Persistence | ADR-003 |
 | Library scanning | ADR-004 |
 | Subsonic | ADR-035 |
+| Jellyfin | ADR-097 |
 | Podcasts | ADR-037 (read this one first) |
 | Phone Sync | ADR-060 |
 | CI and releases | ADR-033 |

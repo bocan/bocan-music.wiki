@@ -1,4 +1,4 @@
-Podcasts, internet radio, Subsonic servers, scrobbling, and Phone Sync. This page is part of the [[Feature List|Features]] and describes shipped functionality only.
+Podcasts, internet radio, Subsonic and Jellyfin servers, scrobbling, and Phone Sync. This page is part of the [[Feature List|Features]] and describes shipped functionality only.
 
 ## Podcasts
 
@@ -42,9 +42,23 @@ Subsonic, Navidrome, Airsonic, and OpenSubsonic servers are first-class sources 
 
 How to use it: [[Subsonic Servers|Subsonic-Servers]].
 
+## Streaming Servers (Jellyfin)
+
+Jellyfin servers are sources too, listed in the sidebar under the Subsonic servers:
+
+- **More than one server,** each with its own sidebar section and the same ⌘⇧1 to ⌘⇧9 shortcuts, counted across Subsonic and Jellyfin servers together.
+- **Sign in with a password or Quick Connect.** Bòcan keeps only the sign-in token, in the macOS Keychain, never the password. Removing a server asks the server to end the sign-in.
+- **Per-server browsing:** Songs (the whole library, paged), Albums, Artists, Genres, Playlists, Starred, Random, Recently Added, and Most Played.
+- **Per-server controls:** preferred format (Original, MP3, Opus, AAC, or FLAC), bitrate cap, next-track pre-caching, self-signed TLS allowance, inclusion in global search, sidebar visibility, play reports, and favourite sync.
+- **Search across every Jellyfin server** that opts in.
+- **Offline handling:** per-server status dots, an offline banner with **Retry now**, or **Sign in again** when the server refuses the sign-in.
+- **Favourites and play counts:** a star you set becomes a favourite on the server, and finished plays count on the server.
+
+How to use it: [[Jellyfin Servers|Jellyfin-Servers]].
+
 ## Scrobbling and Listening History
 
-- **Three scrobbling services:** Last.fm, ListenBrainz, and Rocksky, all opt-in, plus optional per-server Subsonic scrobbling.
+- **Three scrobbling services:** Last.fm, ListenBrainz, and Rocksky, all opt-in, plus optional per-server Subsonic and Jellyfin play reports.
 - **Correct eligibility rules:** at least 30 seconds long and played at least 50% or 4 minutes, with paused time excluded.
 - **Offline-resilient queue** with retry backoff, a dead-letter queue, pending and sent-today counts, and explicit Retry Failed and Discard Failed controls.
 - **Credentials in the Keychain,** never in preferences files.

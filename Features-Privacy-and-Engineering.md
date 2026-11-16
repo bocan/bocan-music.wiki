@@ -23,7 +23,7 @@ How to install and update: [[Installation]].
 For the technically curious, the foundations under all of the above:
 
 - **Swift 6 strict concurrency:** `@MainActor` isolation, `Sendable` where it matters, zero data races by design.
-- **Twelve clean SPM modules** (Observability, Persistence, AudioEngine, Metadata, Acoustics, Subsonic, Library, Playback, Scrobble, Podcasts, SyncServer, UI) with no upward imports and their own test suites.
+- **Thirteen clean SPM modules** (Observability, Persistence, AudioEngine, Metadata, Acoustics, Subsonic, Jellyfin, Library, Playback, Scrobble, Podcasts, SyncServer, UI) with no upward imports and their own test suites.
 - **An 80% line-coverage gate in CI**; the build fails if coverage drops.
 - **GRDB 7** with typed repositories, FTS5 full-text search, reactive observation, and 53 numbered schema migrations.
 - **A serious end-to-end XCUITest suite:** menu crawls, shortcut-parity tests, settings and window crawls, visualizer liveness checks, accessibility audits, and hermetic loopback servers standing in for radio stations and podcast feeds.

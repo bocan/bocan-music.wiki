@@ -54,7 +54,7 @@ Bòcan aims to be fully usable without a mouse or a screen:
 - **Dedicated windows** for the main browser, Mini Player, Settings, Equaliser and DSP, Library Summary, Full-screen Visualizer, Track Info, Log Console, Help, About, and Notices and Licences (third-party licences rendered in-app, no browser).
 - **Single-instance enforcement:** launching a second copy just activates the running one.
 - **Launch at login** option, window-mode restoration, and a quit guard during scans and analysis.
-- **In-app Help** (⌘?) with seven pages: Getting Started, Podcasts, Internet Radio, Subsonic Servers, Keyboard Shortcuts, Mouse Buttons, and Supported Formats. Automated tests check that each help string is in the String Catalog and that each shortcut the help mentions agrees with the menus.
+- **In-app Help** (⌘?) with eight pages: Getting Started, Podcasts, Internet Radio, Subsonic Servers, Jellyfin Servers, Keyboard Shortcuts, Mouse Buttons, and Supported Formats. Automated tests check that each help string is in the String Catalog and that each shortcut the help mentions agrees with the menus.
 - Native window tabbing is deliberately disabled: every main window shares one view model, so tabs would have been a lie.
 
 ## Keyboard Shortcuts
@@ -68,7 +68,7 @@ Settings uses the modern macOS System Settings layout, organised into sections:
 - **General:** launch at login, window-mode restoration, menu bar extra, the three Dock options, and track-change notifications.
 - **Appearance:** theme, accent colour, row density.
 - **Library:** folder watching, cover-art embedding, Deep Dive, and library roots management.
-- **Sources:** the Subsonic server list and per-server editors, with Test Connection and Test All.
+- **Sources:** a Subsonic / Jellyfin switch over each kind's server list and per-server editors, with Test Connection (Test Server for Jellyfin) and Test All, and password or Quick Connect sign-in for Jellyfin.
 - **Smart Playlists:** live-update default, observation debounce window, and random-order re-rolling.
 - **Podcasts:** refresh, auto-download, skip intervals, default speed, storefront, and Podcast Index API status.
 - **Phone Sync:** the enable toggle, paired phones with revocation, pairing, and sync profiles.

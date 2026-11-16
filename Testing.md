@@ -24,7 +24,7 @@ How Bòcan is tested, and which command to run. The detail is in [DEVELOPMENT.md
 
 Each module is a Swift package with its own tests. The module names for `make test-<module>` are:
 
-`observability`, `persistence`, `metadata`, `library`, `acoustics`, `audio-engine`, `playback`, `scrobble`, `subsonic`, `podcasts`, `sync-server`, `ui`
+`observability`, `persistence`, `metadata`, `library`, `acoustics`, `audio-engine`, `playback`, `scrobble`, `subsonic`, `jellyfin`, `podcasts`, `sync-server`, `ui`
 
 `make test-audio-engine` needs FFmpeg from Homebrew.
 

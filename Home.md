@@ -4,7 +4,7 @@
 
 **The music player macOS deserves.** No Electron. No Catalyst. No subscription. No cloud. Just your music, played beautifully.
 
-Bòcan is a native Swift 6 music player for macOS 15 (Sequoia) and later, built around owning and enjoying your own library. It plays local files, podcasts, internet radio, and Subsonic-family servers through one gapless audio engine.
+Bòcan is a native Swift 6 music player for macOS 15 (Sequoia) and later, built around owning and enjoying your own library. It plays local files, podcasts, internet radio, Subsonic-family servers and Jellyfin servers through one gapless audio engine.
 
 ![Bòcan demo](https://raw.githubusercontent.com/bocan/bocan-music/main/assets/demo.gif)
 
@@ -31,12 +31,13 @@ Sparkle keeps the app current after that. New here? Start with [[Getting Started
 
 ## In-App Help
 
-The same seven pages as the in-app help (**Help → Bòcan Music Help**), in the same order. The Podcasts and Internet Radio pages here have more detail than the app.
+The same eight pages as the in-app help (**Help → Bòcan Music Help**), in the same order. The Podcasts and Internet Radio pages here have more detail than the app.
 
 - [[Getting Started|Getting-Started]]: your first ten minutes.
 - [[Podcasts]]: subscribe, download, chapters, transcripts, and per-show settings.
 - [[Internet Radio|Internet-Radio]]: add stations and station lists, and see stream details.
 - [[Subsonic Servers|Subsonic-Servers]]: Subsonic, Navidrome, and Airsonic as sources.
+- [[Jellyfin Servers|Jellyfin-Servers]]: Jellyfin as a source, with password or Quick Connect sign-in.
 - [[Keyboard Shortcuts|Keyboard-Shortcuts]]: the full shortcut reference.
 - [[Mouse Buttons|Mouse-Buttons]]: back and forward buttons, and the Logitech workaround.
 - [[Supported Formats|Supported-Formats]]: what plays and which tags are read.

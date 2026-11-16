@@ -40,6 +40,7 @@ The catalog is divided into seven pages. Each page describes shipped functionali
 - **Podcasts:** search and subscribe, Podcasting 2.0, downloads, per-show settings, OPML.
 - **Internet Radio:** the station catalog, stream support, live titles, stream details.
 - **Streaming Servers (Subsonic Family):** more than one Subsonic, Navidrome, Airsonic, or OpenSubsonic server.
+- **Streaming Servers (Jellyfin):** more than one Jellyfin server, beside the Subsonic ones.
 - **Scrobbling and Listening History:** Last.fm, ListenBrainz, and Rocksky.
 - **Phone Sync:** one-way local sync to the Android companion app.
 

@@ -110,6 +110,22 @@ The dot next to each server shows its state:
 
 More detail is in [[Subsonic Servers|Subsonic-Servers]].
 
+## Jellyfin servers
+
+The dots mean the same as for Subsonic servers. What to do differs in two places:
+
+| Problem | What to do |
+|---|---|
+| Orange dot, or a banner with **Sign in again** | The server no longer accepts the saved sign-in, for example because the device was removed in the Jellyfin dashboard. Click **Sign in again**, or select the server in **Settings → Sources**, and sign in once more |
+| **Test Server** says "Quick Connect is off on this server" | Switch Quick Connect on in the Jellyfin dashboard, or sign in with the password |
+| Red dot | Check the URL (including `http://` or `https://` and the port), the network, and that the server is running |
+
+- Use **Test Server** in the server editor under **Settings → Sources**. It shows the server's name and version, and whether Quick Connect is on.
+- For a server with a self-signed certificate, turn on **Allow self-signed TLS certificate** for that server.
+- The bitrate cap works only with a format other than **Original**.
+
+More detail is in [[Jellyfin Servers|Jellyfin-Servers]].
+
 ## Podcasts
 
 ### A show stopped refreshing
